@@ -1,0 +1,150 @@
+^C:\USERS\ASUS\CLIONPROJECTS\SEARCH_ENGINE\BUILD\_DEPS\RAPIDJSON-SUBBUILD\CMAKEFILES\D5E2DEC0C2715482D076195044B279AC\RAPIDJSON-POPULATE-MKDIR.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -Dcfgdir=/Debug -P C:/Users/ASUS/CLionProjects/search_engine/build/_deps/rapidjson-subbuild/rapidjson-populate-prefix/tmp/rapidjson-populate-mkdirs.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/ASUS/CLionProjects/search_engine/build/_deps/rapidjson-subbuild/rapidjson-populate-prefix/src/rapidjson-populate-stamp/Debug/rapidjson-populate-mkdir
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ASUS\CLIONPROJECTS\SEARCH_ENGINE\BUILD\_DEPS\RAPIDJSON-SUBBUILD\CMAKEFILES\D5E2DEC0C2715482D076195044B279AC\RAPIDJSON-POPULATE-DOWNLOAD.RULE
+setlocal
+cd C:\Users\ASUS\CLionProjects\search_engine\build\_deps
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/ASUS/CLionProjects/search_engine/build/_deps/rapidjson-subbuild/rapidjson-populate-prefix/tmp/rapidjson-populate-gitclone.cmake
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/ASUS/CLionProjects/search_engine/build/_deps/rapidjson-subbuild/rapidjson-populate-prefix/src/rapidjson-populate-stamp/Debug/rapidjson-populate-download
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ASUS\CLIONPROJECTS\SEARCH_ENGINE\BUILD\_DEPS\RAPIDJSON-SUBBUILD\CMAKEFILES\D5E2DEC0C2715482D076195044B279AC\RAPIDJSON-POPULATE-UPDATE.RULE
+setlocal
+cd C:\Users\ASUS\CLionProjects\search_engine\build\_deps\rapidjson-src
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P C:/Users/ASUS/CLionProjects/search_engine/build/_deps/rapidjson-subbuild/rapidjson-populate-prefix/tmp/rapidjson-populate-gitupdate.cmake
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ASUS\CLIONPROJECTS\SEARCH_ENGINE\BUILD\_DEPS\RAPIDJSON-SUBBUILD\CMAKEFILES\D5E2DEC0C2715482D076195044B279AC\RAPIDJSON-POPULATE-PATCH.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/ASUS/CLionProjects/search_engine/build/_deps/rapidjson-subbuild/rapidjson-populate-prefix/src/rapidjson-populate-stamp/Debug/rapidjson-populate-patch
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ASUS\CLIONPROJECTS\SEARCH_ENGINE\BUILD\_DEPS\RAPIDJSON-SUBBUILD\CMAKEFILES\D5E2DEC0C2715482D076195044B279AC\RAPIDJSON-POPULATE-CONFIGURE.RULE
+setlocal
+cd C:\Users\ASUS\CLionProjects\search_engine\build\_deps\rapidjson-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/ASUS/CLionProjects/search_engine/build/_deps/rapidjson-subbuild/rapidjson-populate-prefix/src/rapidjson-populate-stamp/Debug/rapidjson-populate-configure
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ASUS\CLIONPROJECTS\SEARCH_ENGINE\BUILD\_DEPS\RAPIDJSON-SUBBUILD\CMAKEFILES\D5E2DEC0C2715482D076195044B279AC\RAPIDJSON-POPULATE-BUILD.RULE
+setlocal
+cd C:\Users\ASUS\CLionProjects\search_engine\build\_deps\rapidjson-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/ASUS/CLionProjects/search_engine/build/_deps/rapidjson-subbuild/rapidjson-populate-prefix/src/rapidjson-populate-stamp/Debug/rapidjson-populate-build
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ASUS\CLIONPROJECTS\SEARCH_ENGINE\BUILD\_DEPS\RAPIDJSON-SUBBUILD\CMAKEFILES\D5E2DEC0C2715482D076195044B279AC\RAPIDJSON-POPULATE-INSTALL.RULE
+setlocal
+cd C:\Users\ASUS\CLionProjects\search_engine\build\_deps\rapidjson-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/ASUS/CLionProjects/search_engine/build/_deps/rapidjson-subbuild/rapidjson-populate-prefix/src/rapidjson-populate-stamp/Debug/rapidjson-populate-install
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ASUS\CLIONPROJECTS\SEARCH_ENGINE\BUILD\_DEPS\RAPIDJSON-SUBBUILD\CMAKEFILES\D5E2DEC0C2715482D076195044B279AC\RAPIDJSON-POPULATE-TEST.RULE
+setlocal
+cd C:\Users\ASUS\CLionProjects\search_engine\build\_deps\rapidjson-build
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/ASUS/CLionProjects/search_engine/build/_deps/rapidjson-subbuild/rapidjson-populate-prefix/src/rapidjson-populate-stamp/Debug/rapidjson-populate-test
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ASUS\CLIONPROJECTS\SEARCH_ENGINE\BUILD\_DEPS\RAPIDJSON-SUBBUILD\CMAKEFILES\F90CDC40391A1A81428E61BADF245BDC\RAPIDJSON-POPULATE-COMPLETE.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory C:/Users/ASUS/CLionProjects/search_engine/build/_deps/rapidjson-subbuild/CMakeFiles/Debug
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/ASUS/CLionProjects/search_engine/build/_deps/rapidjson-subbuild/CMakeFiles/Debug/rapidjson-populate-complete
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch C:/Users/ASUS/CLionProjects/search_engine/build/_deps/rapidjson-subbuild/rapidjson-populate-prefix/src/rapidjson-populate-stamp/Debug/rapidjson-populate-done
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ASUS\CLIONPROJECTS\SEARCH_ENGINE\BUILD\_DEPS\RAPIDJSON-SUBBUILD\CMAKEFILES\D4BBB4349422BA03D422C844A59FA647\RAPIDJSON-POPULATE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\ASUS\CLIONPROJECTS\SEARCH_ENGINE\BUILD\_DEPS\RAPIDJSON-SUBBUILD\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/ASUS/CLionProjects/search_engine/build/_deps/rapidjson-subbuild -BC:/Users/ASUS/CLionProjects/search_engine/build/_deps/rapidjson-subbuild --check-stamp-file C:/Users/ASUS/CLionProjects/search_engine/build/_deps/rapidjson-subbuild/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

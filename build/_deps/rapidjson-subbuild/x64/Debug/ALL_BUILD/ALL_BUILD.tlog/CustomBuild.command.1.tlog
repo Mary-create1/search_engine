@@ -1,0 +1,10 @@
+^C:\USERS\ASUS\CLIONPROJECTS\SEARCH_ENGINE\BUILD\_DEPS\RAPIDJSON-SUBBUILD\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/ASUS/CLionProjects/search_engine/build/_deps/rapidjson-subbuild -BC:/Users/ASUS/CLionProjects/search_engine/build/_deps/rapidjson-subbuild --check-stamp-file C:/Users/ASUS/CLionProjects/search_engine/build/_deps/rapidjson-subbuild/CMakeFiles/generate.stamp
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

@@ -1,0 +1,9 @@
+{
+  "config": {
+    "name": "MySearch",
+    "version": "1.0",
+    "max_responses": 5
+  },
+  "files": ["resources/file001.txt"]
+}
+

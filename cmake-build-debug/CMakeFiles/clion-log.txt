@@ -1,0 +1,6 @@
+"C:\Program Files\JetBrains\CLion 2020.3.2\bin\cmake\win\bin\cmake.exe" -DCMAKE_BUILD_TYPE=Debug -G "CodeBlocks - MinGW Makefiles" C:\Users\ASUS\CLionProjects\search_engine
+-- Could NOT find Python (missing: Python_EXECUTABLE Interpreter) 
+-- Using the multi-header code from C:/Users/ASUS/CLionProjects/search_engine/cmake-build-debug/_deps/nlohmann_json-src/include/
+-- Configuring done
+-- Generating done
+-- Build files have been written to: C:/Users/ASUS/CLionProjects/search_engine/cmake-build-debug

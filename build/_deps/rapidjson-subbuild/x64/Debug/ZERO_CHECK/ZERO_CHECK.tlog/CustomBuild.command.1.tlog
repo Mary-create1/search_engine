@@ -1,0 +1,10 @@
+^C:\USERS\ASUS\CLIONPROJECTS\SEARCH_ENGINE\BUILD\_DEPS\RAPIDJSON-SUBBUILD\CMAKEFILES\D4BBB4349422BA03D422C844A59FA647\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -SC:/Users/ASUS/CLionProjects/search_engine/build/_deps/rapidjson-subbuild -BC:/Users/ASUS/CLionProjects/search_engine/build/_deps/rapidjson-subbuild --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file C:/Users/ASUS/CLionProjects/search_engine/build/_deps/rapidjson-subbuild/rapidjson-populate.sln
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

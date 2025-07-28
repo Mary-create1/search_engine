@@ -1,0 +1,2 @@
+C:\mingw64\bin\ar.exe qc libsearch_engine_lib.a  CMakeFiles/search_engine_lib.dir/src/inverted_index.cpp.obj CMakeFiles/search_engine_lib.dir/src/search_server.cpp.obj
+C:\mingw64\bin\ranlib.exe libsearch_engine_lib.a
