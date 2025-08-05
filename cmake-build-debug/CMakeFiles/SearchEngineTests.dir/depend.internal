@@ -13,6 +13,7 @@ CMakeFiles/SearchEngineTests.dir/src/search_server.cpp.obj
  C:/Users/ASUS/CLionProjects/search_engine/src/search_server.cpp
  C:/Users/ASUS/CLionProjects/search_engine/src/search_server.h
 CMakeFiles/SearchEngineTests.dir/src/tests/test_converter_json.cpp.obj
+ ../src/converter_json.h
  C:/Users/ASUS/CLionProjects/search_engine/src/tests/test_converter_json.cpp
  _deps/googletest-src/googletest/include/gtest/gtest-death-test.h
  _deps/googletest-src/googletest/include/gtest/gtest-matchers.h
@@ -34,7 +35,9 @@ CMakeFiles/SearchEngineTests.dir/src/tests/test_converter_json.cpp.obj
  _deps/googletest-src/googletest/include/gtest/internal/gtest-port.h
  _deps/googletest-src/googletest/include/gtest/internal/gtest-string.h
  _deps/googletest-src/googletest/include/gtest/internal/gtest-type-util.h
+ _deps/nlohmann_json-src/single_include/nlohmann/json.hpp
 CMakeFiles/SearchEngineTests.dir/src/tests/test_inverted_index.cpp.obj
+ ../src/inverted_index.h
  C:/Users/ASUS/CLionProjects/search_engine/src/tests/test_inverted_index.cpp
  _deps/googletest-src/googletest/include/gtest/gtest-death-test.h
  _deps/googletest-src/googletest/include/gtest/gtest-matchers.h
@@ -57,6 +60,8 @@ CMakeFiles/SearchEngineTests.dir/src/tests/test_inverted_index.cpp.obj
  _deps/googletest-src/googletest/include/gtest/internal/gtest-string.h
  _deps/googletest-src/googletest/include/gtest/internal/gtest-type-util.h
 CMakeFiles/SearchEngineTests.dir/src/tests/test_search_server.cpp.obj
+ ../src/inverted_index.h
+ ../src/search_server.h
  C:/Users/ASUS/CLionProjects/search_engine/src/tests/test_search_server.cpp
  _deps/googletest-src/googletest/include/gtest/gtest-death-test.h
  _deps/googletest-src/googletest/include/gtest/gtest-matchers.h

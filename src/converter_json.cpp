@@ -4,9 +4,17 @@
 #include <stdexcept>
 #include <nlohmann/json.hpp>
 #include <filesystem>
+#include <algorithm> // Для std::transform
 
 using json = nlohmann::json;
 namespace fs = std::filesystem;
+
+// Функция для нормализации слов (приведение к нижнему регистру)
+std::string normalize(const std::string& word) {
+    std::string normalized_word = word;
+    std::transform(normalized_word.begin(), normalized_word.end(), normalized_word.begin(), ::tolower);
+    return normalized_word;
+}
 
 // Загрузка JSON-данных из файла
 json ConverterJSON::LoadJsonFromFile(const std::string& filename) {

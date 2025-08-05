@@ -1,9 +1,13 @@
 {
   "config": {
-    "name": "MySearch",
-    "version": "1.0",
+    "name": "SkillboxSearchEngine",
+    "version": "0.1",
     "max_responses": 5
   },
-  "files": ["resources/file001.txt"]
+  "files": [
+    "C:/Users/ASUS/CLionProjects/search_engine/resources/file001.txt",
+    "C:/Users/ASUS/CLionProjects/search_engine/resources/file002.txt",
+    "C:/Users/ASUS/CLionProjects/search_engine/resources/file003.txt"
+  ]
 }
 

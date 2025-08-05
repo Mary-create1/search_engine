@@ -12,6 +12,7 @@ CMakeFiles/SearchEngineTests.dir/src/search_server.cpp.obj: ../src/inverted_inde
 CMakeFiles/SearchEngineTests.dir/src/search_server.cpp.obj: ../src/search_server.cpp
 CMakeFiles/SearchEngineTests.dir/src/search_server.cpp.obj: ../src/search_server.h
 
+CMakeFiles/SearchEngineTests.dir/src/tests/test_converter_json.cpp.obj: ../src/converter_json.h
 CMakeFiles/SearchEngineTests.dir/src/tests/test_converter_json.cpp.obj: ../src/tests/test_converter_json.cpp
 CMakeFiles/SearchEngineTests.dir/src/tests/test_converter_json.cpp.obj: _deps/googletest-src/googletest/include/gtest/gtest-death-test.h
 CMakeFiles/SearchEngineTests.dir/src/tests/test_converter_json.cpp.obj: _deps/googletest-src/googletest/include/gtest/gtest-matchers.h
@@ -33,7 +34,9 @@ CMakeFiles/SearchEngineTests.dir/src/tests/test_converter_json.cpp.obj: _deps/go
 CMakeFiles/SearchEngineTests.dir/src/tests/test_converter_json.cpp.obj: _deps/googletest-src/googletest/include/gtest/internal/gtest-port.h
 CMakeFiles/SearchEngineTests.dir/src/tests/test_converter_json.cpp.obj: _deps/googletest-src/googletest/include/gtest/internal/gtest-string.h
 CMakeFiles/SearchEngineTests.dir/src/tests/test_converter_json.cpp.obj: _deps/googletest-src/googletest/include/gtest/internal/gtest-type-util.h
+CMakeFiles/SearchEngineTests.dir/src/tests/test_converter_json.cpp.obj: _deps/nlohmann_json-src/single_include/nlohmann/json.hpp
 
+CMakeFiles/SearchEngineTests.dir/src/tests/test_inverted_index.cpp.obj: ../src/inverted_index.h
 CMakeFiles/SearchEngineTests.dir/src/tests/test_inverted_index.cpp.obj: ../src/tests/test_inverted_index.cpp
 CMakeFiles/SearchEngineTests.dir/src/tests/test_inverted_index.cpp.obj: _deps/googletest-src/googletest/include/gtest/gtest-death-test.h
 CMakeFiles/SearchEngineTests.dir/src/tests/test_inverted_index.cpp.obj: _deps/googletest-src/googletest/include/gtest/gtest-matchers.h
@@ -56,6 +59,8 @@ CMakeFiles/SearchEngineTests.dir/src/tests/test_inverted_index.cpp.obj: _deps/go
 CMakeFiles/SearchEngineTests.dir/src/tests/test_inverted_index.cpp.obj: _deps/googletest-src/googletest/include/gtest/internal/gtest-string.h
 CMakeFiles/SearchEngineTests.dir/src/tests/test_inverted_index.cpp.obj: _deps/googletest-src/googletest/include/gtest/internal/gtest-type-util.h
 
+CMakeFiles/SearchEngineTests.dir/src/tests/test_search_server.cpp.obj: ../src/inverted_index.h
+CMakeFiles/SearchEngineTests.dir/src/tests/test_search_server.cpp.obj: ../src/search_server.h
 CMakeFiles/SearchEngineTests.dir/src/tests/test_search_server.cpp.obj: ../src/tests/test_search_server.cpp
 CMakeFiles/SearchEngineTests.dir/src/tests/test_search_server.cpp.obj: _deps/googletest-src/googletest/include/gtest/gtest-death-test.h
 CMakeFiles/SearchEngineTests.dir/src/tests/test_search_server.cpp.obj: _deps/googletest-src/googletest/include/gtest/gtest-matchers.h

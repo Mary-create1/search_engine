@@ -23,6 +23,14 @@ int main(int argc, char* argv[]) {
         std::vector<std::string> queries = converter.GetRequests();
         int responses_limit = converter.GetResponsesLimit();
 
+        // Проверка наличия документов и запросов
+        if (docs.empty()) {
+            throw std::runtime_error("No documents found in config.json");
+        }
+        if (queries.empty()) {
+            throw std::runtime_error("No queries found in requests.json");
+        }
+
         InvertedIndex index;
         index.UpdateDocumentBase(docs);
 
@@ -31,12 +39,10 @@ int main(int argc, char* argv[]) {
 
         // Преобразование результата поиска
         auto results = ConvertToPairFormat(raw_results);
-
         converter.PutAnswers(results);
     } catch (const std::exception &ex) {
-        std::cerr << ex.what() << std::endl;
+        std::cerr << "Error: " << ex.what() << std::endl;
         return EXIT_FAILURE;
     }
     return EXIT_SUCCESS;
 }
-
